@@ -55,3 +55,7 @@ int CALLBACK WinMain(
 |-
 |SW_SHOWNORMAL <br> 1  ||  Activates and displays a window. If the window is minimized or maximized, the system restores it to its original size and position. An application should specify this flag when displaying the window for the first time.
 |}
+
+
+==References==
+# https://msdn.microsoft.com/en-us/library/windows/desktop/ms633559(v=vs.85).aspx
