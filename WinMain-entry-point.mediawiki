@@ -58,4 +58,4 @@ int CALLBACK WinMain(
 
 
 ==References==
-# https://msdn.microsoft.com/en-us/library/windows/desktop/ms633559(v=vs.85).aspx
+# [[WinMain entry point | https://msdn.microsoft.com/en-us/library/windows/desktop/ms633559(v=vs.85).aspx]]
