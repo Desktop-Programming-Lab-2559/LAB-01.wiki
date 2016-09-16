@@ -3,7 +3,6 @@ The user-provided entry point for a graphical Windows-based application.
 '''WinMain''' is the conventional name used for the application entry point. For more information, see Remarks.
 
 ==Syntax==
-
 <source lang="C">
 int CALLBACK WinMain(
   _In_ HINSTANCE hInstance,
@@ -27,8 +26,8 @@ int CALLBACK WinMain(
 |-
 | nCmdShow [in] || int || Controls how the window is to be shown. This parameter can be one of the following values.
 |}
- 
 
+==nCmdShow==
 {|class = "wikimedia"
 |-
 |Value	||Meaning
