@@ -51,12 +51,39 @@ WinMain(HINSTANCE hInst, HINSTANCE hPrev, LPSTR  lpCmdLine, int nCmdshow)
 
 ## คำถาม 
 1. นักศึกษาพบปัญหาในการคอมไพล์โปรแกรมหรือไม่ ถ้าเจอให้บอกที่ผิดและแนวทางการแก้ไข
+2. ให้ทดลองแก้ไข <code> MessageBox(...) </code> โดยการเปลี่ยน <code> MB_OK </code> เป็นค่าอื่นๆ  (ดูได้จากอ้างอิงด้านล่าง)
 
-
-
+```c 
+ 	MessageBox(NULL, "Hello World! This is my first win32 program!", "Lesson1", MB_OK);
+```
+				
 
 
 ##[อ้างอิง](https://github.com/Desktop-Programming-Lab-2559/LAB-01/wiki/References)
 WinMain (..), MessageBox(..) 
  
 * [theForger's Win32 API Programming Tutorial](http://www.winprog.org/tutorial/start.html)
+
+###ไอคอนรูปต่างๆ 
+
+ID  | Icon
+---|---
+MB_ICONQUESTION | <img src="http://www.win32developer.com/images/iconquestion.jpg" alt="MB_ICONQUESTION" width="40" height="40">
+MB_ICONWARNING |  <img src="http://www.win32developer.com/images/iconwarning.jpg" alt="MB_ICONWARNING" width="40" height="40">  
+MB_ICONINFORMATION | <img src="http://www.win32developer.com/images/iconinformation.jpg" alt="MB_ICONINFORMATION" width="40" height="40"> 
+MB_ICONERROR | <img src="http://www.win32developer.com/images/iconerror.jpg" alt="MB_ICONERROR" width="40" height="40"> 
+
+นอกจาก element หลักๆ แล้ว เรายังสามารถใช้ไอคอนต่างๆ ร่วมกันได้  (เช่น Yes, No, Cancel, เป็นต้น)
+
+ID  | Icon ต่างๆ 
+---|---
+MB_ABORTRETRYIGNORE | Abort, Retry และ Ignore
+MB_CANCELTRYCONTINUE | Cancel, Try Again และ Continue
+MB_HELP | Help
+MB_OK | OK
+MB_OKCANCEL | OK และ  Cancel
+MB_RETRYCANCEL | Retry และ  Cancel
+MB_YESNO | Yes และ No
+MB_YESNOCANCEL | Yes, Noและ Cancel
+
+
