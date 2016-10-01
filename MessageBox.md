@@ -36,7 +36,7 @@ IDRETRY | เมื่อกดปุ่ม Retry
 IDTRYAGAIN | เมื่อกดปุ่ม Try Again
 IDYES | เมื่อกดปุ่ม Yes
 
-ตัวอย่าง
+##ตัวอย่าง
 ```c 
   int nResult = MessageBox(NULL,
                    "An example of Cancel,Retry,Continue",
