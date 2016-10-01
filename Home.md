@@ -24,4 +24,13 @@
 * [Lesson 16 GDI Tools: Brushes](http://www.functionx.com/win32/Lesson17.htm)
 
 
-
+ 
+##Windows Controls                                                                       
+* [Introduction](http://www.functionx.com/win32/Lesson06.htm)
+* [Progress Bars](http://www.functionx.com/win32/controls/ProgressBars.htm)
+* [Combo Boxes](http://www.functionx.com/win32/controls/combobox.htm)
+* [Scroll Bars](http://www.functionx.com/win32/controls/scrollbars.htm)
+* [List Boxes](http://www.functionx.com/win32/controls/listbox.htm)
+* [Date Time Picker](http://www.functionx.com/win32/controls/dtp.htm)
+* [Month Calendar](http://www.functionx.com/win32/controls/monthcalendar.htm)
+                  
