@@ -63,8 +63,10 @@ WinMain(HINSTANCE hInst, HINSTANCE hPrev, LPSTR  lpCmdLine, int nCmdshow)
 WinMain (..), MessageBox(..) 
  
 * [theForger's Win32 API Programming Tutorial](http://www.winprog.org/tutorial/start.html)
+* [Win32 programming tutorials](http://www.win32developer.com/tutorial.shtm)
 
-###ไอคอนรูปต่างๆ 
+
+##ID ต่างๆ ที่น่าสนใจ
 
 ID  | Icon
 ---|---
@@ -86,4 +88,14 @@ MB_RETRYCANCEL | Retry และ  Cancel
 MB_YESNO | Yes และ No
 MB_YESNOCANCEL | Yes, Noและ Cancel
 
-
+ID  |  เหตุการณ์ที่ส่ง ID กลับจาก MessageBox 
+---|---
+IDABORT | เมื่อกดปุ่ม Abort
+IDCANCEL | เมื่อกดปุ่ม Cancel  
+IDCONTINUE | เมื่อกดปุ่ม Continue 
+IDIGNORE | เมื่อกดปุ่ม Ignore 
+IDNO | เมื่อกดปุ่ม No 
+IDOK | เมื่อกดปุ่ม OK 
+IDRETRY | เมื่อกดปุ่ม Retry 
+IDTRYAGAIN | เมื่อกดปุ่ม Try Again
+IDYES | เมื่อกดปุ่ม Yes
