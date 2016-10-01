@@ -23,6 +23,7 @@ MB_YESNOCANCEL | Yes, Noและ Cancel
 
 
 เมื่อเรากดปุ่มต่างๆ บน messagebox ระบบจะส่ง message กลับมาตาม ID ของปุ่มที่เรากด ได้แก่
+
 ID  |  เหตุการณ์ที่ส่ง ID กลับจาก MessageBox 
 ---|---
 IDABORT | เมื่อกดปุ่ม Abort
@@ -37,9 +38,27 @@ IDYES | เมื่อกดปุ่ม Yes
 
 ตัวอย่าง
 ```c 
-
   int nResult = MessageBox(NULL,
                    "An example of Cancel,Retry,Continue",
                    "Hello Message Box!",
                    MB_ICONERROR|MB_ABORTRETRYIGNORE);
 ```
+ค่าของ <code>int nResult</code> ที่ส่งกลับมาจาก <code>MessageBox</code> อาจจะเป็น <code>IDABORT</code> ,  <code>IDRETRY</code> หรือ <code>IDIGNORE</code> ตามที่ผู้ใช้กด โดยเราสามารถพิจารณาค่า ได้โดยการใช้คำสั่ง switch ดังต่อไปนี้
+
+```c 
+
+	switch(nResult)
+	{
+		case IDABORT:
+			// statements รองรับการกดปุ่ม 'Abort' 
+			break;
+		case IDRETRY:
+			// statements รองรับการกดปุ่ม 'Retry'  
+			break;
+		case IDIGNORE:
+			// statements รองรับการกดปุ่ม 'Ignore' 
+			break;
+	}
+```
+ 
+ 
