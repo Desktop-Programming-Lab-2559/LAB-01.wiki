@@ -1,36 +1,29 @@
 # ใบงานที่ 1 เรื่อง การเขียนโปรแกรม Win32 ด้วยภาษา C
 
-##References and Links
-* [Walkthrough: Creating Windows Desktop Applications (C++)](https://msdn.microsoft.com/en-us/library/bb384843.aspx)
+#ส่วนประกอบของวินโดวส์
+ ![](https://github.com/Desktop-Programming-Lab-2559/LAB-01/blob/master/imgs/Picture1.png?raw=true)
 
-* [Windows Tutorial 1](http://www.win32developer.com/tutorial/windows/windows_tutorial_1.shtm)
+###Control menu หรือ system menu 
 
-## [Functionx Win32 Programming](http://www.functionx.com/win32/index.htm)
-* [Lesson 1 Win32 Fundamentals](http://www.functionx.com/win32/Lesson01.htm)
-* [Lesson 2 Introduction to Resources](http://www.functionx.com/win32/Lesson02.htm)
-* [Lesson 3 List-Based Resources](http://www.functionx.com/win32/Lesson03.htm)
-* [Lesson 4 Dialog Boxes](http://www.functionx.com/win32/Lesson04.htm)
-* [Lesson 5 Messages and Events](http://www.functionx.com/win32/Lesson05.htm)
-* [Lesson 6 Object-Oriented Win32](http://www.functionx.com/win32/Lesson06.htm)
-* [Lesson 7 Anatomy of a Window](http://www.functionx.com/win32/Lesson07.htm)
-* [Lesson 8 Types of Windows](http://www.functionx.com/win32/Lesson08.htm)
-* [Lesson 9 Graphical Device Interface](http://www.functionx.com/win32/Lesson10.htm)
-* [Lesson 10 GDI Fundamental Shapes](http://www.functionx.com/win32/Lesson11.htm)
-* [Lesson 11 GDI Closed Shapes](http://www.functionx.com/win32/Lesson12.htm)
-* [Lesson 12 GDI Colors](http://www.functionx.com/win32/Lesson13.htm)
-* [Lesson 13 Bitmaps](http://www.functionx.com/win32/Lesson14.htm)
-* [Lesson 14 GDI Tools: Fonts](http://www.functionx.com/win32/Lesson15.htm)
-* [Lesson 15 GDI Tools: Pens](http://www.functionx.com/win32/Lesson16.htm)
-* [Lesson 16 GDI Tools: Brushes](http://www.functionx.com/win32/Lesson17.htm)
+มีลักษณะเป็นไอคอนประจำโปรแกรม มีที่ตั้งอยู่มุมบนซ้ายมือของหน้าต่าง สามารถใช้คีย์บอร์ดเรียกใช้งานได้ด้วยการกด alternate + space bar หน้าที่ของเมนูนี้คือให้ผู้ใช้สามารถเปลี่ยนขนาดหรือย้ายตำแหน่งของ windows ได้คือสามารถปิดโปรแกรมได้โดยการดับเบิ้ลคลิกที่ไอคอนของโปรแกรม 
 
+### Title bar 
+Title bar เป็นแถบที่อยู่บนสุดของ windows ใช้สำหรับแสดงชื่อของแอพพลิเคชั่นดูเอกสารหาก windows เป็น active window ก็จะมีสีต่างไปจาก windows  อื่นๆ 
 
- 
-##Windows Controls                                                                       
-* [Introduction](http://www.functionx.com/win32/Lesson06.htm)
-* [Progress Bars](http://www.functionx.com/win32/controls/ProgressBars.htm)
-* [Combo Boxes](http://www.functionx.com/win32/controls/combobox.htm)
-* [Scroll Bars](http://www.functionx.com/win32/controls/scrollbars.htm)
-* [List Boxes](http://www.functionx.com/win32/controls/listbox.htm)
-* [Date Time Picker](http://www.functionx.com/win32/controls/dtp.htm)
-* [Month Calendar](http://www.functionx.com/win32/controls/monthcalendar.htm)
-                  
+###window title 
+window title จะแตกต่างกันไปตามชนิดของ windows อาจจะเป็นชื่อของ application ชื่อเอกสารหรือชื่อของไฟล์ที่เปิดใช้งานอยู่
+
+### menu bar 
+menu bar เป็นรายการของข้อมูลที่ใช้ปพลิเคชั่นนั้นมีไว้ให้ใช้งานส่วนมากจะมีเมนูที่ชื่อ file edit help
+
+### scroll bar 
+scroll bar เป็นแถบที่มีลูกศรอยู่สองด้านและมีกล่องสี่เหลี่ยมซึ่งเรียกว่า square block อยู่ตรงกลางใช้สำหรับเลื่อนไปดูข้อมูลที่ไม่สามารถแสดงได้ทั้งหมดใน windows เดียว
+
+###ปุ่ม minimize และ maximize 
+ปุ่ม minimize มีลักษณะคล้ายเครื่องหมาย space bar ใช้สำหรับย่อให้ windows อยู่ในรูปไอคอน ส่วนปุ่ม maximize มีลักษณะเป็นรูปสี่เหลี่ยมใช้เพื่อขยาย windows ให้มีขนาดเต็มหน้าจอ desktop
+
+### windows corner 
+windows corner เป็นกรอบที่อยู่ตรงมุมของ windows ใช้ในการย่อหรือขยาย windows ทั้งสองแนวพร้อมพร้อมกัน
+
+###Working Area 
+พื้นที่ทำงานเป็นพื้นที่ว่างตรงกลางสำหรับให้ผู้ใช้ทำงานเช่นพื้นที่ในการพิมพ์งานหรือพื้นที่ในการวาดรูปเป็นต้น
